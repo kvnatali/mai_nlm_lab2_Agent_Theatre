@@ -1,0 +1,3 @@
+Финальный промпт YandexART (Полотно III): Oil on canvas, 19th-century entomologist-tester cabinet, scholar in profile split by candlelight and monitor glow, flat seismograph line, one red pixel. Лимит 500 символов соблюдён.
+
+Правило генерации YandexART: Строго запрещены слова hyperrealistic, cyberpunk, neon.
